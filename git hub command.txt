@@ -1,0 +1,13 @@
+git init
+
+git remote add origin  ==(GitHub repo)
+
+git add .(for multiple file)
+
+git add .(for single file)
+
+git commit -m "msg "
+
+git push origin master
+
+wappalyzer(extension for knowing framework)
